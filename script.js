@@ -12,7 +12,7 @@ $("duyurular").innerHTML = li(DUYURULAR, ([t, b]) => {
   return `<time><b>${g}</b>${AYLAR[a - 1]}<br>${y}</time><h3>${b}</h3>`;
 });
 $("haberler").innerHTML = li(HABERLER, ([t, b], i) =>
-  `<span class="resim"><img src="images/haber${i + 1}.jpg" alt="" onerror="this.remove()"></span><div><h3>${b}</h3><time>${t}</time></div>`);
+  `<span class="resim"><img src="images/haber${i + 1}.jpg" alt="" onerror="this.onerror=null;this.src='images/ornek-haber${i + 1}.svg'"></span><div><h3>${b}</h3><time>${t}</time></div>`);
 $("diger").innerHTML = li(DIGER, ([t, b]) => `<time>${t}</time><h3>${b}</h3>`);
 $("sayilar").innerHTML = li(SAYILAR, ([n, ad]) => `<b>${n}</b>${ad}`);
 $("alt").innerHTML = Object.entries(ALT).map(([baslik, dizi]) =>
@@ -20,6 +20,7 @@ $("alt").innerHTML = Object.entries(ALT).map(([baslik, dizi]) =>
 
 let sira = 0;
 const goster = n => { sira = (n + AFISLER.length) % AFISLER.length; $("afis").src = AFISLER[sira]; };
+$("afis").onerror = () => { $("afis").src = `images/ornek-afis${sira + 1}.svg`; };
 $("geri").onclick = () => goster(sira - 1);
 $("ileri").onclick = () => goster(sira + 1);
 goster(0);
