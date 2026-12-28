@@ -12,8 +12,14 @@ const MENU = {
     "Fakülteler": ["Mühendislik ve Doğa Bilimleri Fakültesi","Mimarlık ve Tasarım Fakültesi","Bilgisayar ve Bilişim Bilimleri Fakültesi"],
     "Yüksekokullar": ["Teknik Bilimler Meslek Yüksekokulu"]
   },
-  "İdari": { "İdari Birimler": ["Genel Sekreterlik","Daire Başkanlıkları"] },
-  "Araştırma": { "Araştırma": ["Araştırma Merkezleri"] },
+  "İdari": {
+    "Genel Sekreterlik": ["Genel Sekreterlik"],
+    "Daire Başkanlıkları": ["Bilgi İşlem Daire Başkanlığı","İdari ve Mali İşler Daire Başkanlığı","Kütüphane ve Dokümantasyon Daire Başkanlığı","Öğrenci İşleri Daire Başkanlığı","Personel Daire Başkanlığı","Strateji Geliştirme Daire Başkanlığı","Yapı İşleri ve Teknik Daire Başkanlığı","Sağlık Kültür ve Spor Daire Başkanlığı"],
+    "Diğer Birimler": ["Hukuk Müşavirliği","Kurumsal İletişim Koordinatörlüğü","İş Sağlığı ve Güvenliği Koordinatörlüğü","Döner Sermaye İşletmesi Müdürlüğü","Yazı İşleri Şube Müdürlüğü","Koruma ve Güvenlik Şube Müdürlüğü","Destek Hizmetleri Şube Müdürlüğü"]
+  },
+  "Araştırma": {
+    "Araştırma Merkezleri": ["Sürekli Eğitim Uygulama ve Araştırma Merkezi Müdürlüğü","Enerji Teknolojileri Araştırmaları Geliştirme Uygulama ve Araştırma Merkezi","Konya Teknik Üniversitesi Mimarlık ve Kentsel Tasarım Uygulama ve Araştırma Merkezi","Kariyer Merkezi","Savunma Uzay ve Havacılık Teknolojileri Uygulama ve Araştırma Merkezi","Merkezi Laboratuvar Uygulama ve Araştırma Merkezi Müdürlüğü","Nanoteknoloji ve İleri Malzemeler Geliştirilmesi Uygulama ve Araştırma Merkezi","Uzaktan Eğitim Uygulama ve Araştırma Merkezi","Yapay Zeka Uygulama ve Araştırma Merkezi","Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi","Obruk Uygulama, Araştırma Merkezi","Süstaşları Uygulama ve Araştırma Merkezi","Psikolojik Danışma ve Rehberlik Uygulama ve Araştırma Merkezi"]
+  },
   "Öğrenci": { "Öğrenci": ["Akademik Takvim","Yemekhane","Kütüphane","Topluluklar"] },
   "İletişim": { "İletişim": ["Konum ve Kampüs","Telefon Rehberi"] },
   "e-KTÜN": { "e-KTÜN": ["E-Posta","Öğrenci Bilgi Sistemi","Personel Bilgi Sistemi","Uzaktan Eğitim"] }

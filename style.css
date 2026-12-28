@@ -74,6 +74,12 @@ footer li b{display:block;color:#fff;font-weight:500}
   nav{gap:16px;font-size:.92rem}
   .rozet{display:none}
 }
+/* Uzun tek listeler üç sütuna bölünür */
+@media(min-width:901px){
+  .panel>div:only-child:has(li:nth-child(9)){grid-column:1/-1}
+  .panel>div:only-child:has(li:nth-child(9)) ul{columns:3;column-gap:60px}
+  .panel>div:only-child li{break-inside:avoid}
+}
 @media(max-width:1200px){.sutunlar{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
   .ust{display:none}
