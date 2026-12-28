@@ -20,8 +20,13 @@ const MENU = {
   "Araştırma": {
     "Araştırma Merkezleri": ["Sürekli Eğitim Uygulama ve Araştırma Merkezi Müdürlüğü","Enerji Teknolojileri Araştırmaları Geliştirme Uygulama ve Araştırma Merkezi","Konya Teknik Üniversitesi Mimarlık ve Kentsel Tasarım Uygulama ve Araştırma Merkezi","Kariyer Merkezi","Savunma Uzay ve Havacılık Teknolojileri Uygulama ve Araştırma Merkezi","Merkezi Laboratuvar Uygulama ve Araştırma Merkezi Müdürlüğü","Nanoteknoloji ve İleri Malzemeler Geliştirilmesi Uygulama ve Araştırma Merkezi","Uzaktan Eğitim Uygulama ve Araştırma Merkezi","Yapay Zeka Uygulama ve Araştırma Merkezi","Teknoloji Transfer Ofisi Uygulama ve Araştırma Merkezi","Obruk Uygulama, Araştırma Merkezi","Süstaşları Uygulama ve Araştırma Merkezi","Psikolojik Danışma ve Rehberlik Uygulama ve Araştırma Merkezi"]
   },
-  "Öğrenci": { "Öğrenci": ["Akademik Takvim","Yemekhane","Kütüphane","Topluluklar"] },
-  "İletişim": { "İletişim": ["Konum ve Kampüs","Telefon Rehberi"] },
+  "Öğrenci": {
+    "Lisansüstü": ["Öğrenci Bilgi Sistemi","Akademik Takvim"],
+    "Lisans / Ön Lisans": ["Öğrenci Bilgi Sistemi","Akademik Takvim","Aday Öğrenci","Online İlişik Kesme"],
+    "Uzaktan Öğretim": ["Uzaktan Öğretim Giriş","Uzaktan Öğretim Merkez Sayfası"],
+    "Sosyal Tesisler": ["Kütüphane","Yemekhane","Öğrenci Toplulukları"]
+  },
+  "İletişim": { "İletişim": ["KTÜNİMER","Fikrim Var","Bilgi Edinme","Konum ve Kampüs","Telefon Rehberi"] },
   "e-KTÜN": { "e-KTÜN": ["E-Posta","Öğrenci Bilgi Sistemi","Personel Bilgi Sistemi","Uzaktan Eğitim"] }
 };
 const UST = ["Aday","Mezun","Sektörel Hizmet","E-Bülten","Ktünsem","Kütüphane","Kalite","Sıralamalarımız","English"];
