@@ -1,11 +1,21 @@
 // İçeriği buradan değiştirin. Duyuru ve haberler örnek veridir.
+// Her ana başlığın altında sütunlar, her sütunun altında bağlantılar var.
 const MENU = {
-  "Üniversitemiz": ["Tanıtım","Tarihçe","Yönetim","Mevzuatlar"],
-  "Akademik": ["Enstitüler","Fakülteler","Yüksekokullar"],
-  "İdari": ["Genel Sekreterlik","Daire Başkanlıkları"],
-  "Araştırma": ["Araştırma Merkezleri"],
-  "Öğrenci": ["Akademik Takvim","Yemekhane","Kütüphane","Topluluklar"],
-  "İletişim": ["Konum ve Kampüs","Telefon Rehberi"]
+  "Üniversitemiz": {
+    "Kurumsal": ["Tanıtım","Tarihçe","Organizasyon Şeması","Kurumsal Kimlik","Stratejik Plan","Önceki Rektörlerimiz","Emekli Öğretim Elemanlarımız"],
+    "Yönetim": ["Rektör","Rektör Yardımcıları","Rektör Danışmanları","Genel Sekreter","Senato","Yönetim Kurulu","Kalite-Üst Yönetim","İç Denetim Birimi"],
+    "Kurul-Komisyon ve Koordinatörlükler": ["Kurullar","Komisyonlar","Koordinatörlükler"],
+    "Mevzuatlar": ["Genel ve Özel Mevzuatlar","Protokoller ve İş Birlikleri","SAYP Programı"]
+  },
+  "Akademik": {
+    "Enstitüler": ["Lisansüstü Eğitim Enstitüsü"],
+    "Fakülteler": ["Mühendislik ve Doğa Bilimleri Fakültesi","Mimarlık ve Tasarım Fakültesi","Bilgisayar ve Bilişim Bilimleri Fakültesi"],
+    "Yüksekokullar": ["Teknik Bilimler Meslek Yüksekokulu"]
+  },
+  "İdari": { "İdari Birimler": ["Genel Sekreterlik","Daire Başkanlıkları"] },
+  "Araştırma": { "Araştırma": ["Araştırma Merkezleri"] },
+  "Öğrenci": { "Öğrenci": ["Akademik Takvim","Yemekhane","Kütüphane","Topluluklar"] },
+  "İletişim": { "İletişim": ["Konum ve Kampüs","Telefon Rehberi"] }
 };
 const UST = ["Aday","Mezun","Sektörel Hizmet","E-Bülten","Ktünsem","Kütüphane","Kalite","Sıralamalarımız","English"];
 const DUYURULAR = [
