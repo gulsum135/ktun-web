@@ -1,0 +1,1 @@
+logo.png, kampus.jpg, haber1.jpg-haber4.jpg, afis1.jpg, afis2.jpg dosyalarını buraya koyun.

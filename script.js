@@ -1,14 +1,28 @@
 const $ = id => document.getElementById(id);
+const li = (dizi, f) => dizi.map((x, i) => `<li>${f(x, i)}</li>`).join("");
 
 $("menu").innerHTML = Object.entries(MENU).map(([baslik, alt]) =>
-  `<details name="m"><summary>${baslik}</summary><ul>${alt.map(a => `<li><a href="#">${a}</a></li>`).join("")}</ul></details>`
+  `<details name="m"><summary>${baslik}</summary><ul>${li(alt, a => `<a href="#">${a}</a>`)}</ul></details>`
 ).join("");
+$("ustLink").innerHTML = li(UST, a => `<a href="#">${a}</a>`);
 
-$("hizli").innerHTML = HIZLI.map(([ad, url]) => `<li><a href="${url}">${ad}</a></li>`).join("");
+const AYLAR = ["OCAK","ŞUBAT","MART","NİSAN","MAYIS","HAZİRAN","TEMMUZ","AĞUSTOS","EYLÜL","EKİM","KASIM","ARALIK"];
+$("duyurular").innerHTML = li(DUYURULAR, ([t, b]) => {
+  const [g, a, y] = t.split(".");
+  return `<time><b>${g}</b>${AYLAR[a - 1]}<br>${y}</time><h3>${b}</h3>`;
+});
+$("haberler").innerHTML = li(HABERLER, ([t, b], i) =>
+  `<span class="resim"><img src="images/haber${i + 1}.jpg" alt="" onerror="this.remove()"></span><div><h3>${b}</h3><time>${t}</time></div>`);
+$("diger").innerHTML = li(DIGER, ([t, b]) => `<time>${t}</time><h3>${b}</h3>`);
+$("sayilar").innerHTML = li(SAYILAR, ([n, ad]) => `<b>${n}</b>${ad}`);
+$("alt").innerHTML = Object.entries(ALT).map(([baslik, dizi]) =>
+  `<section><h2>${baslik}</h2><ul>${li(dizi, x => x)}</ul></section>`).join("");
 
-const liste = veri => veri.map(([tarih, baslik]) => `<li><time>${tarih}</time>${baslik}</li>`).join("");
-$("duyurular").innerHTML = liste(DUYURULAR);
-$("haberler").innerHTML = liste(HABERLER);
+let sira = 0;
+const goster = n => { sira = (n + AFISLER.length) % AFISLER.length; $("afis").src = AFISLER[sira]; };
+$("geri").onclick = () => goster(sira - 1);
+$("ileri").onclick = () => goster(sira + 1);
+goster(0);
 
 $("menuBtn").onclick = () => {
   const acik = $("menu").classList.toggle("acik");

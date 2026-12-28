@@ -4,28 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KTÜN – Öğrenci Tasarım Projesi</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <p class="uyari">Öğrenci projesi: Konya Teknik Üniversitesi’nin resmi sitesi değildir.</p>
+<div class="ust"><em>“Gelişimin Öncüsü”</em><ul id="ustLink"></ul></div>
 <header>
-  <a class="marka" href="#">Konya Teknik Üniversitesi</a>
+  <a class="logo" href="#">KTÜN<img src="images/logo.png" alt="" onerror="this.remove()"></a>
   <button id="menuBtn" aria-expanded="false" aria-controls="menu">Menü</button>
   <nav id="menu" aria-label="Ana menü"></nav>
 </header>
 <main>
-  <section class="kahraman">
-    <h1>Gelişimin Öncüsü</h1>
-    <p>Selçuklu, Konya</p>
-    <a class="dugme" href="https://aday.ktun.edu.tr/">Aday öğrenci sayfasına git</a>
-  </section>
-  <ul class="hizli" id="hizli"></ul>
+  <div class="kapak"><img src="images/kampus.jpg" alt="Kampüs görünümü" onerror="this.remove()"></div>
   <div class="sutunlar">
-    <section><h2>Duyurular</h2><ul id="duyurular"></ul></section>
-    <section><h2>Haberler</h2><ul id="haberler"></ul></section>
+    <section><h2>Duyurular</h2><ul id="duyurular"></ul><a class="tumu" href="https://www.ktun.edu.tr/tr/Universite/TumDuyurular">Tüm duyuruları gör</a></section>
+    <section><h2>Haberler</h2><ul id="haberler"></ul><a class="tumu" href="https://www.ktun.edu.tr/tr/Universite/TumHaberler">Tüm haberleri gör</a></section>
+    <section><h2>Etkinlikler</h2>
+      <div class="afis"><img id="afis" alt="Etkinlik afişi"><button id="geri" aria-label="Önceki">‹</button><button id="ileri" aria-label="Sonraki">›</button></div>
+      <a class="tumu" href="https://www.ktun.edu.tr/tr/Universite/TumEtkinlikTakvimi">Tüm etkinlikleri gör</a></section>
+    <section><h2>Diğer Duyurular</h2><ul id="diger"></ul></section>
   </div>
+  <ul class="sayilar" id="sayilar"></ul>
 </main>
-<footer><p>Santral: (0332) 205 10 00</p><p>iletisim@ktun.edu.tr</p></footer>
+<footer id="alt"></footer>
 <script src="veri.js"></script>
 <script src="script.js"></script>
 </body>
