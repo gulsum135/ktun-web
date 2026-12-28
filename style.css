@@ -1,0 +1,29 @@
+:root{--lacivert:#102a4c;--cini:#0b7a8a;--zemin:#fff;--yazi:#16202c;--cizgi:#d5dde6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--yazi);background:var(--zemin)}
+a{color:inherit}
+ul{list-style:none}
+.uyari{background:#ffe9a8;text-align:center;font-size:.85rem;padding:4px 16px}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:16px 5%;border-bottom:3px solid var(--cini)}
+.marka{font-weight:700;font-size:1.2rem;color:var(--lacivert);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+details{position:relative}
+summary{cursor:pointer;list-style:none}
+details ul{position:absolute;right:0;z-index:2;background:var(--zemin);border:1px solid var(--cizgi);min-width:220px;padding:8px 16px}
+#menuBtn{display:none;padding:6px 14px}
+.kahraman{background:var(--lacivert);color:#fff;padding:96px 5%}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1}
+.dugme{display:inline-block;margin-top:24px;background:var(--cini);padding:10px 20px;text-decoration:none}
+.hizli{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));padding:0 5%;border-bottom:1px solid var(--cizgi)}
+.hizli a{display:block;padding:20px 0;color:var(--cini);font-weight:600}
+.sutunlar{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;padding:48px 5%}
+h2{color:var(--lacivert);margin-bottom:12px}
+.sutunlar li{padding:14px 0;border-top:1px solid var(--cizgi)}
+time{display:block;font-size:.85rem;color:var(--cini)}
+footer{background:var(--lacivert);color:#fff;padding:32px 5%}
+@media(max-width:800px){
+  #menuBtn{display:block}
+  nav{display:none;width:100%;flex-direction:column;gap:8px}
+  nav.acik{display:flex}
+  details ul{position:static;border:0}
+}
