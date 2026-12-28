@@ -15,7 +15,8 @@ const MENU = {
   "İdari": { "İdari Birimler": ["Genel Sekreterlik","Daire Başkanlıkları"] },
   "Araştırma": { "Araştırma": ["Araştırma Merkezleri"] },
   "Öğrenci": { "Öğrenci": ["Akademik Takvim","Yemekhane","Kütüphane","Topluluklar"] },
-  "İletişim": { "İletişim": ["Konum ve Kampüs","Telefon Rehberi"] }
+  "İletişim": { "İletişim": ["Konum ve Kampüs","Telefon Rehberi"] },
+  "e-KTÜN": { "e-KTÜN": ["E-Posta","Öğrenci Bilgi Sistemi","Personel Bilgi Sistemi","Uzaktan Eğitim"] }
 };
 const UST = ["Aday","Mezun","Sektörel Hizmet","E-Bülten","Ktünsem","Kütüphane","Kalite","Sıralamalarımız","English"];
 const DUYURULAR = [

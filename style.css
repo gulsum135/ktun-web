@@ -1,4 +1,4 @@
-:root{--kirmizi:#b72526;--koyu:#2d2926;--siyah:#222;--zemin:#f0f0ee;--yazi:#111}
+:root{--kirmizi:#b52525;--koyu:#2d2926;--siyah:#222;--zemin:#f0f0ee;--yazi:#111}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:15px/1.5 Poppins,system-ui,sans-serif;background:var(--zemin);color:var(--yazi)}
 ul{list-style:none}
@@ -56,6 +56,24 @@ footer h2{color:#fff;font-size:1.15em;border-bottom:1px solid var(--kirmizi);pad
 footer li{margin-bottom:6px;line-height:1.68;overflow-wrap:anywhere}
 footer li b{display:block;color:#fff;font-weight:500}
 .alt-serit{background:#222;color:#999;font-size:.7rem;padding:4px 6px;border-top:1px solid #fff2}
+/* Üst kısım: şeritler kampüs görselinin üzerinde durur */
+@media(min-width:901px){
+  :root{--kenar:max(3%,calc((100% - 1336px)/2))}
+  .ust{position:relative;z-index:1;margin-top:35px;min-height:29px;justify-content:space-between;padding:0 var(--kenar) 0 calc(var(--kenar) + 200px);font-size:.95rem}
+  .ust ul{justify-content:flex-end}
+  header{margin-top:11px;min-height:67px;padding:0 var(--kenar);gap:34px;box-shadow:0 4px 10px #0004}
+  .logo{left:var(--kenar);top:-68px;width:170px;height:170px}
+  nav{gap:34px;font-size:1.1rem}
+  .rozet{height:67px;margin-left:-18px}
+  .kapak{margin-top:-142px;height:min(56vw,680px)}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .ust{font-size:.75rem}
+  .ust ul{gap:10px;flex-wrap:nowrap}
+  .ust em{display:none}
+  nav{gap:16px;font-size:.92rem}
+  .rozet{display:none}
+}
 @media(max-width:1200px){.sutunlar{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
   .ust{display:none}
@@ -63,6 +81,7 @@ footer li b{display:block;color:#fff;font-weight:500}
   .logo{position:relative;left:0;top:0;width:56px;height:56px;font-size:.85rem}
   .logo img{inset:0;width:56px;height:56px}
   #menuBtn{display:block}
+  .rozet{display:none}
   nav{display:none;width:100%;flex-direction:column;gap:8px;max-height:calc(100vh - 90px);overflow:auto}
   .oge{display:block}
   nav.acik{display:flex}
