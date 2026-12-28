@@ -29,7 +29,24 @@ const DIGER = [
 const AFISLER = ["images/afis1.jpg","images/afis2.jpg"];
 const SAYILAR = [[3199,"Ön lisans öğrenci sayısı"],[5155,"Lisans öğrenci sayısı"],[2224,"Lisansüstü öğrenci sayısı"],[10578,"Toplam öğrenci sayısı"]];
 const ALT = {
-  "Linkler": ["CİMER","YÖK","NVİ","TÜBİTAK","UNİKOP","E-Devlet","EUROPASS","KVKK Aydınlatma Metni"],
-  "İletişim": ["Santral: (0332) 205 10 00","Fax: 0(332) 354 00 12","iletisim@ktun.edu.tr","lee@ktun.edu.tr","muhendislik@ktun.edu.tr","3bf@ktun.edu.tr"],
-  "Adres": ["Rektörlük: Akademi Mah. Yeni İstanbul Cad. No:235/1, Selçuklu/KONYA","Mühendislik ve Doğa Bilimleri Fakültesi: Ardıçlı Mah. Rauf Orbay Cad. 42250, Selçuklu/KONYA"]
+  "Linkler": ["CİMER (Cumhurbaşkanlığı İletişim Merkezi)","YÖK (Yükseköğretim Kurulu)","NVİ (Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü)","TÜBİTAK (Türkiye Bilimsel ve Teknolojik Araştırma Kurumu)","UNİKOP (KOP Bölgesi Üniversiteler Birliği)","Sıralamalarımız","E-DEVLET","MYK Ulusal Meslek Standartları","MYK Ulusal Yeterlilik","EUROPASS","KTÜNSEM","TAGEM","BASIN İLAN KURUMU","KVKK Aydınlatma Metni"],
+  // Her grupta ilk yazı kalın başlık, sonrakiler alt satırdır.
+  "İletişim": [
+    ["Santral","Telefon: (0332) 205 10 00"],
+    ["Rektörlük","Fax : 0(332) 354 00 12","Email : iletisim@ktun.edu.tr"],
+    ["Lisansüstü Eğitim Enstitüsü","Email: lee@ktun.edu.tr","Telefon : 0(332) 205 14 58"],
+    ["Mühendislik ve Doğa Bilimleri Fakültesi","Email: muhendislik@ktun.edu.tr","Telefon : 0(332) 205 13 64","Fax : 0(332) 241 06 35"],
+    ["Mimarlık ve Tasarım Fakültesi","Email: mimarliktasarim@ktun.edu.tr","Telefon : 0(332) 205 1277-1447","Fax : 0(332) 241 23 00"],
+    ["Bilgisayar ve Bilişim Bilimleri Fakültesi","Email: 3bf@ktun.edu.tr","Telefon : 0(332) 205 14 19","Fax : 0(332) 241 06 35"],
+    ["Teknik Bilimler Meslek Yüksekokulu","Email: teknikbilimler@ktun.edu.tr","Telefon : 0(332) 205 1488"]
+  ],
+  "Adres": [
+    ["Rektörlük / Mimarlık ve Tasarım Fakültesi","Akademi Mah. Yeni İstanbul Cad. No:235/1, Selçuklu/KONYA"],
+    ["Lisansüstü Eğitim Enstitüsü","Ardıçlı Mah. Rauf Orbay Cad. 42250 Selçuklu, KONYA Mühendislik ve Doğa Bilimleri Fakültesi B Blok 1. Kat"],
+    ["Mühendislik ve Doğa Bilimleri Fakültesi","Ardıçlı Mah. Rauf Orbay Cad. 42250, Selçuklu/KONYA"],
+    ["Bilgisayar ve Bilişim Bilimleri Fakültesi","Ardıçlı Mah. Rauf Orbay Cad. 42250, Selçuklu/KONYA"],
+    ["Teknik Bilimler Meslek Yüksekokulu","Ardıçlı Mah. İsmet Paşa Cad. No:351, 42250, Selçuklu/KONYA"],
+    ["Kep Adresi","konyateknikuniversitesi@hs01.kep.tr"],
+    ["Ulusal Elektronik Tebligat Adresi","35118-88118-25698"]
+  ]
 };

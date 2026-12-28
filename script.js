@@ -15,8 +15,11 @@ $("haberler").innerHTML = li(HABERLER, ([t, b], i) =>
   `<span class="resim"><img src="images/haber${i + 1}.jpg" alt="" onerror="this.onerror=null;this.src='images/ornek-haber${i + 1}.svg'"></span><div><h3>${b}</h3><time>${t}</time></div>`);
 $("diger").innerHTML = li(DIGER, ([t, b]) => `<time>${t}</time><h3>${b}</h3>`);
 $("sayilar").innerHTML = li(SAYILAR, ([n, ad]) => `<b>${n}</b>${ad}`);
+const satir = x => Array.isArray(x)
+  ? `<b>${x[0]}</b>${x.slice(1).map(s => `<p>${s}</p>`).join("")}`
+  : x;
 $("alt").innerHTML = Object.entries(ALT).map(([baslik, dizi]) =>
-  `<section><h2>${baslik}</h2><ul>${li(dizi, x => x)}</ul></section>`).join("");
+  `<section><h2>${baslik}</h2><ul>${li(dizi, satir)}</ul></section>`).join("");
 
 let sira = 0;
 const goster = n => { sira = (n + AFISLER.length) % AFISLER.length; $("afis").src = AFISLER[sira]; };

@@ -35,9 +35,15 @@ time{color:var(--kirmizi);font-weight:600;font-size:.85rem}
 .tumu{color:var(--kirmizi);font-weight:700}
 .sayilar{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;background:#ddd;padding:24px 0;text-transform:uppercase}
 .sayilar b{display:block;font-size:3.5rem;font-weight:400}
-footer{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;background:var(--koyu);color:#bbb;padding:40px 10%}
-footer h2{color:#fff;font-size:1.1rem;border-bottom:2px solid var(--kirmizi);padding-bottom:12px}
-footer li{margin-bottom:8px}
+footer{display:grid;grid-template-columns:190px minmax(0,600px);gap:13px;padding:16px 6px 32px;color:#aaa;font-size:.72rem;background:linear-gradient(90deg,#2d2926 25%,#2d2926ee 55%,#2d2926b8),url(images/kampus.jpg) right bottom/70% auto no-repeat,#2d2926}
+.marka{display:flex;flex-direction:column;align-items:center;gap:18px}
+.marka-logo{width:84px;height:84px;border-radius:50%}
+.sosyal{display:flex;justify-content:center;gap:15px;width:100%;border-top:1px solid #fff3;padding-top:18px;font-size:.9rem}
+.alt-sutunlar{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;align-items:start}
+footer h2{color:#fff;font-size:.8rem;border-bottom:1px solid var(--kirmizi);padding-bottom:10px;margin-bottom:12px}
+footer li{margin-bottom:6px;line-height:1.7;overflow-wrap:anywhere}
+footer li b{display:block;color:#fff;font-weight:600}
+.alt-serit{background:#222;color:#999;font-size:.7rem;padding:4px 6px;border-top:1px solid #fff2}
 @media(max-width:1200px){.sutunlar{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
   .ust{display:none}
@@ -48,6 +54,6 @@ footer li{margin-bottom:8px}
   nav{display:none;width:100%;flex-direction:column;gap:8px}
   nav.acik{display:flex}
   details ul{position:static}
-  .sutunlar,footer{grid-template-columns:1fr}
+  .sutunlar,footer,.alt-sutunlar{grid-template-columns:1fr}
   .sayilar{grid-template-columns:1fr 1fr}
 }
